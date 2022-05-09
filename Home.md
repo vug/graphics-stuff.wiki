@@ -17,3 +17,18 @@ mandelbrot.exe > foo.pbm
 magick foo.pbm foo.png
 magick foo.pbm -compress none foo.ppm
 ```
+
+# Line Drawing
+
+* https://github.com/miloyip/line "2D Line Drawing Samples" Bresenham, Anti-aliasing by super sampling, Anti-aliasing by SDF
+* https://stackoverflow.com/questions/24679963/precise-subpixel-line-drawing-algorithm-rasterization-algorithm/24682318#24682318
+* http://members.chello.at/~easyfilter/bresenham.html anti-aliased version, also circle and Bezier
+* https://en.wikipedia.org/wiki/Line_drawing_algorithm
+  * https://en.wikipedia.org/wiki/Bresenham%27s_line_algorithm
+  * https://en.wikipedia.org/wiki/Digital_differential_analyzer_(graphics_algorithm)
+  * https://en.wikipedia.org/wiki/Xiaolin_Wu%27s_line_algorithm
+
+Windows specific
+* https://docs.microsoft.com/en-us/windows/win32/gdiplus/-gdiplus-about-gdi--about GDI+
+* https://docs.microsoft.com/en-us/windows/win32/gdiplus/-gdiplus-drawing-a-line-use
+* https://docs.microsoft.com/en-us/windows/win32/gdiplus/-gdiplus-antialiasing-with-lines-and-curves-about
