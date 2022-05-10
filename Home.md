@@ -27,6 +27,13 @@ magick foo.pbm -compress none foo.ppm
   * https://en.wikipedia.org/wiki/Bresenham%27s_line_algorithm
   * https://en.wikipedia.org/wiki/Digital_differential_analyzer_(graphics_algorithm)
   * https://en.wikipedia.org/wiki/Xiaolin_Wu%27s_line_algorithm
+* Videos - Brian Will
+  * [2D Graphics Algorithms \(part 1 of 2\)\.mp4 \- YouTube](https://www.youtube.com/watch?v=bfvmPa9eWew&list=WL&index=2)
+  * [2D Graphics Algorithms \(part 2\) \- YouTube](https://www.youtube.com/watch?v=IDFB5CDpLDE&list=WL&index=3)
+  * [2D Algorithms \- part 3 \- YouTube](https://www.youtube.com/watch?v=FS2tNlEAm7Q)
+* Videos - Abdul Bari
+  * [DDA Line Drawing Algorithm \- Computer Graphics \- YouTube](https://www.youtube.com/watch?v=W5P8GlaEOSI&list=WL&index=4)
+  * [Bresenham's Line Drawing Algorithm \- YouTube](https://www.youtube.com/watch?v=RGB-wlatStc&list=WL&index=5&t=127s)
 
 Windows specific
 * https://docs.microsoft.com/en-us/windows/win32/gdiplus/-gdiplus-about-gdi--about GDI+
