@@ -18,6 +18,15 @@ magick foo.pbm foo.png
 magick foo.pbm -compress none foo.ppm
 ```
 
+# Building and running Windows with VS Code
+* [Configure VS Code for Microsoft C++](https://code.visualstudio.com/docs/cpp/config-msvc)
+  * [The term 'cl.exe' is not recognized](https://code.visualstudio.com/docs/cpp/config-msvc#_the-term-clexe-is-not-recognized) 
+  * [Run VS Code outside the Developer Command Prompt](https://code.visualstudio.com/docs/cpp/config-msvc#_run-vs-code-outside-the-developer-command-prompt)
+* https://www.geeksforgeeks.org/vs-code-build-run-and-debug-in-c/
+* [Walkthrough: Compiling a Native C++ Program on the Command Line](https://docs.microsoft.com/en-us/cpp/build/walkthrough-compiling-a-native-cpp-program-on-the-command-line?view=msvc-170)
+* [Compiler options listed by category](https://docs.microsoft.com/en-us/cpp/build/reference/compiler-options-listed-by-category?view=msvc-170)
+  * [/Zi](https://docs.microsoft.com/en-us/cpp/build/reference/z7-zi-zi-debug-information-format?view=msvc-170)
+
 # Line Drawing
 
 * https://github.com/miloyip/line "2D Line Drawing Samples" Bresenham, Anti-aliasing by super sampling, Anti-aliasing by SDF
