@@ -47,4 +47,14 @@ magick foo.pbm -compress none foo.ppm
 # Windows APIs
 * https://docs.microsoft.com/en-us/windows/win32/gdiplus/-gdiplus-about-gdi--about GDI+
 * https://docs.microsoft.com/en-us/windows/win32/gdiplus/-gdiplus-drawing-a-line-use
+  * https://docs.microsoft.com/en-us/windows/win32/gdiplus/-gdiplus-drawing-a-string-use
+* https://docs.microsoft.com/en-us/windows/win32/gdiplus/-gdiplus-using-a-pen-to-draw-lines-and-shapes-use
+* https://docs.microsoft.com/en-us/windows/win32/gdiplus/-gdiplus-using-a-brush-to-fill-shapes-use
+* https://docs.microsoft.com/en-us/windows/win32/gdiplus/-gdiplus-alpha-blending-lines-and-fills-use
+* https://docs.microsoft.com/en-us/windows/win32/gdiplus/-gdiplus-constructing-and-drawing-curves-use
+* https://docs.microsoft.com/en-us/windows/win32/gdiplus/-gdiplus-filling-shapes-with-a-gradient-brush-use
+* https://docs.microsoft.com/en-us/windows/win32/gdiplus/-gdiplus-constructing-and-drawing-paths-use
+* https://docs.microsoft.com/en-us/windows/win32/gdiplus/-gdiplus-using-graphics-containers-use
+* https://docs.microsoft.com/en-us/windows/win32/gdiplus/-gdiplus-transformations-use
+* .
 * https://docs.microsoft.com/en-us/windows/win32/gdiplus/-gdiplus-antialiasing-with-lines-and-curves-about
