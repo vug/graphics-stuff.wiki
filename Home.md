@@ -44,7 +44,7 @@ magick foo.pbm -compress none foo.ppm
   * [DDA Line Drawing Algorithm \- Computer Graphics \- YouTube](https://www.youtube.com/watch?v=W5P8GlaEOSI&list=WL&index=4)
   * [Bresenham's Line Drawing Algorithm \- YouTube](https://www.youtube.com/watch?v=RGB-wlatStc&list=WL&index=5&t=127s)
 
-Windows specific
+# Windows APIs
 * https://docs.microsoft.com/en-us/windows/win32/gdiplus/-gdiplus-about-gdi--about GDI+
 * https://docs.microsoft.com/en-us/windows/win32/gdiplus/-gdiplus-drawing-a-line-use
 * https://docs.microsoft.com/en-us/windows/win32/gdiplus/-gdiplus-antialiasing-with-lines-and-curves-about
