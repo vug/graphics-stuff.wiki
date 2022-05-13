@@ -69,15 +69,21 @@ We are going to use
 * https://blend2d.com/doc/build-instructions.html
 * https://blend2d.com/doc/getting-started.html
 * .
-* `cd repos`
+* `cd dependencies`
 * `git clone https://github.com/asmjit/asmjit`
 * `git clone https://github.com/blend2d/blend2d`
 * `cd blend2d`
 * `mkdir build`
 * `cd build`
 * `cmake .. -DBLEND2D_STATIC=true`
+  * Detects the compiler automatically ("Building for: Visual Studio 17 2022" for my case)
+  * Expects asmjit to be at `dependencies/blend2d/../asmjit`
+  * `BLEND2D_TARGET_TYPE=STATIC` creates a `.lib` file instead of a `.dll` file.
+  * Note that `build` is already in blend2d's `.gitignore`. Therefore generated files do not affect the version control. ^^
 * `cmake --build . --config Release` compiles/builds project
-* ends with: `blend2d.vcxproj -> C:\Users\vug\Documents\repos\blend2d\build\Release\blend2d.lib` a 3MB lib file is there
+* ends with
+  * `blend2d.vcxproj -> C:\Users\vug\Documents\repos\blend2d\build\Release\blend2d.lib` a 3MB lib file is there
+  * `Building Custom Rule C:/Users/vug/Documents/repos/graphics-stuff/dependencies/blend2d/CMakeLists.txt` This can be used to include Blend2d in a project as a CMake dependency.
 
 Now that we have blend2d.lib, use it in a project
 * `#define BL_STATIC` in source code or in compilation arguments
@@ -88,10 +94,11 @@ Now that we have blend2d.lib, use it in a project
 * write to a file `img.writeToFile("bl-getting-started-1.png", codec);`
 
 compile
-* `cl /W4 /EHsc main.cpp /I../../blend2d/src blend2d.lib /MD`. 
+* `cl /W4 /EHsc main.cpp /I../dependencies/blend2d/src ../dependencies/blend2d/build/Release/blend2d.lib /MD`. 
   * `MD` links to `msvcrt.lib`.
   * `/I../../blend2d/src` for include folders for header files
   * https://stackoverflow.com/questions/34085205/unresolved-external-symbol-for-imp-fputws-imp-towupper-in-visual-studio "vc/lib/msvcrt.lib. The library that automatically gets linked when you compile with /MD, the default"
+  * https://gitter.im/blend2d/blend2d?at=5dff6798e0131f50c988e58f
   * https://docs.microsoft.com/en-us/cpp/c-runtime-library/crt-library-features
   * https://docs.microsoft.com/en-us/cpp/build/reference/cl-invokes-the-linker
   * https://docs.microsoft.com/en-us/cpp/build/reference/link-pass-options-to-linker
