@@ -88,7 +88,9 @@ Now that we have blend2d.lib, use it in a project
 * write to a file `img.writeToFile("bl-getting-started-1.png", codec);`
 
 compile
-* cl /W4 /EHsc main.cpp /I../../blend2d/src blend2d.lib /MD
+* `cl /W4 /EHsc main.cpp /I../../blend2d/src blend2d.lib /MD`. 
+  * `MD` links to `msvcrt.lib`.
+  * `/I../../blend2d/src` for include folders for header files
   * https://stackoverflow.com/questions/34085205/unresolved-external-symbol-for-imp-fputws-imp-towupper-in-visual-studio "vc/lib/msvcrt.lib. The library that automatically gets linked when you compile with /MD, the default"
   * https://docs.microsoft.com/en-us/cpp/c-runtime-library/crt-library-features
   * https://docs.microsoft.com/en-us/cpp/build/reference/cl-invokes-the-linker
