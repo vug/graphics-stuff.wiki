@@ -71,8 +71,12 @@ We are going to use
 * .
 * https://training.github.com/downloads/submodule-vs-subtree-cheat-sheet/
 * `cd dependencies`
-* `git clone https://github.com/asmjit/asmjit`
-* `git clone https://github.com/blend2d/blend2d`
+* clone
+  * `git clone https://github.com/asmjit/asmjit`
+  * `git clone https://github.com/blend2d/blend2d`
+* submodule
+  * `git submodule add https://github.com/asmjit/asmjit`
+  * `git submodule add https://github.com/blend2d/blend2d`
 * `cd blend2d`
 * `mkdir build`
 * `cd build`
