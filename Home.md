@@ -1,4 +1,6 @@
-# Bitmaps
+# Wiki Home
+
+## Bitmaps
 
 Directly generating an image by printing out an uncompressed, unserialized bitmap.
 
@@ -18,7 +20,7 @@ magick foo.pbm foo.png
 magick foo.pbm -compress none foo.ppm
 ```
 
-# Building and running Windows with VS Code
+## Building and running Windows with VS Code
 * [Configure VS Code for Microsoft C++](https://code.visualstudio.com/docs/cpp/config-msvc)
   * [The term 'cl.exe' is not recognized](https://code.visualstudio.com/docs/cpp/config-msvc#_the-term-clexe-is-not-recognized) 
   * [Run VS Code outside the Developer Command Prompt](https://code.visualstudio.com/docs/cpp/config-msvc#_run-vs-code-outside-the-developer-command-prompt)
@@ -27,7 +29,7 @@ magick foo.pbm -compress none foo.ppm
 * [Compiler options listed by category](https://docs.microsoft.com/en-us/cpp/build/reference/compiler-options-listed-by-category?view=msvc-170)
   * [/Zi](https://docs.microsoft.com/en-us/cpp/build/reference/z7-zi-zi-debug-information-format?view=msvc-170)
 
-# Line Drawing
+## Line Drawing
 
 * https://github.com/miloyip/line "2D Line Drawing Samples" Bresenham, Anti-aliasing by super sampling, Anti-aliasing by SDF
 * https://stackoverflow.com/questions/24679963/precise-subpixel-line-drawing-algorithm-rasterization-algorithm/24682318#24682318
@@ -59,7 +61,7 @@ magick foo.pbm -compress none foo.ppm
 * .
 * https://docs.microsoft.com/en-us/windows/win32/gdiplus/-gdiplus-antialiasing-with-lines-and-curves-about
 
-# 2D Libraries - Blend2D
+## 2D Libraries - Blend2D
 
 * Looks like Cairo Graphics is not maintained
 * Other ones...
@@ -107,3 +109,27 @@ compile
   * https://docs.microsoft.com/en-us/cpp/c-runtime-library/crt-library-features
   * https://docs.microsoft.com/en-us/cpp/build/reference/cl-invokes-the-linker
   * https://docs.microsoft.com/en-us/cpp/build/reference/link-pass-options-to-linker
+
+## MiniFB
+
+I needed a "window manager" just to render a pixel buffer in a window cross-platform. Though about using GLFW, but that then thought writing OpenGL code to display an image would be an overkill. Then figured to search for "window manager pixel buffer" or something and arrived to https://github.com/emoon/minifb I think it still uses OpenGL, but at least I don't have to write that part of the functionality, it's well abstracted.
+
+```
+mkdir build
+cd build
+cmake .. -L # lists build options
+```
+
+following are for Windows
+
+```
+CMAKE_CONFIGURATION_TYPES:STRING=Debug;Release # means, I can build the project in debug or release mode
+CMAKE_INSTALL_PREFIX:PATH=C:/Program Files (x86)/MiniFB
+MINIFB_AVOID_CPP_HEADERS:BOOL=OFF
+MINIFB_BUILD_EXAMPLES:BOOL=ON
+USE_OPENGL_API:BOOL=ON
+```
+
+* https://cmake.org/cmake/help/latest/variable/CMAKE_CONFIGURATION_TYPES.html
+  * https://stackoverflow.com/questions/16851084/how-to-list-all-cmake-build-options-and-their-default-values
+* to build without IDE as usual `cmake --build . --config Release`
