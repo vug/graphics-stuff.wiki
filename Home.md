@@ -69,6 +69,7 @@ We are going to use
 * https://blend2d.com/doc/build-instructions.html
 * https://blend2d.com/doc/getting-started.html
 * .
+* https://training.github.com/downloads/submodule-vs-subtree-cheat-sheet/
 * `cd dependencies`
 * `git clone https://github.com/asmjit/asmjit`
 * `git clone https://github.com/blend2d/blend2d`
