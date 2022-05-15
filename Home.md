@@ -150,6 +150,10 @@ USE_OPENGL_API:BOOL=ON
   * https://processing.org/reference/noFill_.html
   * https://processing.org/reference/noStroke_.html
   * https://processing.org/reference/stroke_.html
+* hiding symbols from a header -> not possible without c++20 modules
+  * https://stackoverflow.com/questions/13903280/hide-contents-of-third-party-c-header-file
+  * https://softwareengineering.stackexchange.com/questions/236377/splitting-and-hiding-headers-in-a-static-library
+  * https://stackoverflow.com/questions/70201710/how-to-hide-functions-in-c-header-files
 * having variables in a namespace in a header and use it in multiple CPP files via `extern`
   * http://www.cplusplus.com/forum/beginner/135454/ "extern versus namespace"
   * https://stackoverflow.com/questions/28413662/extern-variable-in-namespace-c
