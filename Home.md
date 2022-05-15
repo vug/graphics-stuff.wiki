@@ -150,3 +150,9 @@ USE_OPENGL_API:BOOL=ON
   * https://processing.org/reference/noFill_.html
   * https://processing.org/reference/noStroke_.html
   * https://processing.org/reference/stroke_.html
+* having variables in a namespace in a header and use it in multiple CPP files via `extern`
+  * http://www.cplusplus.com/forum/beginner/135454/ "extern versus namespace"
+  * https://stackoverflow.com/questions/28413662/extern-variable-in-namespace-c
+  * https://gamedev.net/forums/topic/471620-c-how-to-extern-a-namespace/4096962/
+  * https://docs.microsoft.com/en-us/cpp/error-messages/tool-errors/linker-tools-error-lnk2005?view=msvc-170
+  * https://stackoverflow.com/questions/30501919/error-lnk2005-already-defined-in-obj
