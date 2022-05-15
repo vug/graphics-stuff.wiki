@@ -133,3 +133,20 @@ USE_OPENGL_API:BOOL=ON
 * https://cmake.org/cmake/help/latest/variable/CMAKE_CONFIGURATION_TYPES.html
   * https://stackoverflow.com/questions/16851084/how-to-list-all-cmake-build-options-and-their-default-values
 * to build without IDE as usual `cmake --build . --config Release`
+
+## Processing++
+
+* VS Code CPP
+  * https://code.visualstudio.com/docs/cpp/c-cpp-properties-schema-reference
+  * https://code.visualstudio.com/docs/cpp/customize-default-settings-cpp
+* Processing
+  * https://processing.org/reference
+  * https://processing.org/examples/
+* translations
+  * https://processing.org/reference/point_.html
+  * https://processing.org/reference/rect_.html
+  * https://processing.org/reference/background_.html
+  * https://processing.org/reference/fill_.html
+  * https://processing.org/reference/noFill_.html
+  * https://processing.org/reference/noStroke_.html
+  * https://processing.org/reference/stroke_.html
