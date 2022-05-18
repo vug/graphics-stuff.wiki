@@ -142,14 +142,22 @@ USE_OPENGL_API:BOOL=ON
 * Processing
   * https://processing.org/reference
   * https://processing.org/examples/
-* translations
-  * https://processing.org/reference/point_.html
-  * https://processing.org/reference/rect_.html
-  * https://processing.org/reference/background_.html
-  * https://processing.org/reference/fill_.html
-  * https://processing.org/reference/noFill_.html
-  * https://processing.org/reference/noStroke_.html
-  * https://processing.org/reference/stroke_.html
+### translations
+* Shape
+  * Attributes
+    * + https://processing.org/reference/rectMode_.html
+    * ...https://processing.org/reference/ellipseMode_.html
+  * 2D Primitives
+    * https://processing.org/reference/point_.html
+    * ...https://processing.org/reference/rect_.html
+* Color
+  * Setting
+    * https://processing.org/reference/background_.html
+    * ...https://processing.org/reference/colorMode_.html
+    * https://processing.org/reference/fill_.html
+    * https://processing.org/reference/noFill_.html
+    * https://processing.org/reference/noStroke_.html
+    * https://processing.org/reference/stroke_.html
 * hiding symbols from a header -> not possible without c++20 modules
   * https://stackoverflow.com/questions/13903280/hide-contents-of-third-party-c-header-file
   * https://softwareengineering.stackexchange.com/questions/236377/splitting-and-hiding-headers-in-a-static-library
