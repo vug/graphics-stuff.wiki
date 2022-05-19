@@ -143,16 +143,19 @@ USE_OPENGL_API:BOOL=ON
   * https://processing.org/reference
   * https://processing.org/examples/
 ### translations
+* Environment
+  * https://processing.org/reference/size_.html
 * Shape
   * Attributes
     * + https://processing.org/reference/rectMode_.html
-    * ...https://processing.org/reference/ellipseMode_.html
+    * + https://processing.org/reference/ellipseMode_.html
   * 2D Primitives
+    * + https://processing.org/reference/ellipse_.html
     * https://processing.org/reference/point_.html
     * ...https://processing.org/reference/rect_.html
 * Color
   * Setting
-    * https://processing.org/reference/background_.html
+    * ...https://processing.org/reference/background_.html (needs image)
     * ...https://processing.org/reference/colorMode_.html
     * https://processing.org/reference/fill_.html
     * https://processing.org/reference/noFill_.html
