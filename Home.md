@@ -150,9 +150,11 @@ USE_OPENGL_API:BOOL=ON
     * + https://processing.org/reference/rectMode_.html
     * + https://processing.org/reference/ellipseMode_.html
   * 2D Primitives
+    * + https://processing.org/reference/circle_.html
     * + https://processing.org/reference/ellipse_.html
     * https://processing.org/reference/point_.html
     * ...https://processing.org/reference/rect_.html
+    * + https://processing.org/reference/square_.html
 * Color
   * Setting
     * ...https://processing.org/reference/background_.html (needs image)
