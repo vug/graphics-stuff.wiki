@@ -173,3 +173,15 @@ USE_OPENGL_API:BOOL=ON
   * https://gamedev.net/forums/topic/471620-c-how-to-extern-a-namespace/4096962/
   * https://docs.microsoft.com/en-us/cpp/error-messages/tool-errors/linker-tools-error-lnk2005?view=msvc-170
   * https://stackoverflow.com/questions/30501919/error-lnk2005-already-defined-in-obj
+
+## Color stuff
+
+* https://github.com/berendeanicolae/ColorSpace (simple interface)
+  * https://babelcolor.com/index_htm_files/A%20review%20of%20RGB%20color%20spaces.pdf
+* https://github.com/dmilos/color this one is actively developed, but a bit too complex.
+* https://github.com/jgreitemann/colormap colormaps from other famous libraries
+* https://bottosson.github.io/
+  * https://bottosson.github.io/posts/oklab/
+    * https://bottosson.github.io/posts/oklab/#converting-from-linear-srgb-to-oklab C++ logic for conversion
+    * https://bottosson.github.io/posts/colorwrong/#what-can-we-do%3F sRGB <-> linear conversion logic
+  * https://bottosson.github.io/posts/colorpicker/ "Okhsv and Okhsl: Two new color spaces for color picking"
