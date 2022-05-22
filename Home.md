@@ -186,6 +186,9 @@ USE_OPENGL_API:BOOL=ON
     * https://bottosson.github.io/posts/colorwrong/#what-can-we-do%3F sRGB <-> linear conversion logic
   * https://bottosson.github.io/posts/colorpicker/ "Okhsv and Okhsl: Two new color spaces for color picking"
 * https://docs.microsoft.com/en-us/cpp/build/walkthrough-creating-and-using-a-static-library-cpp
+* https://stackoverflow.com/questions/605686/how-to-write-a-multiline-command
+  * https://docs.microsoft.com/en-us/cpp/error-messages/tool-errors/linker-tools-error-lnk1561 <- missing entry point is not a problem with static libraries
+* https://stackoverflow.com/questions/1260748/how-do-i-remove-a-submodule/21211232#21211232
 
 For generating a static library into a `.lib` file, first generate OBJ files:
 
