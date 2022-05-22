@@ -185,3 +185,16 @@ USE_OPENGL_API:BOOL=ON
     * https://bottosson.github.io/posts/oklab/#converting-from-linear-srgb-to-oklab C++ logic for conversion
     * https://bottosson.github.io/posts/colorwrong/#what-can-we-do%3F sRGB <-> linear conversion logic
   * https://bottosson.github.io/posts/colorpicker/ "Okhsv and Okhsl: Two new color spaces for color picking"
+* https://docs.microsoft.com/en-us/cpp/build/walkthrough-creating-and-using-a-static-library-cpp
+
+For generating a static library into a `.lib` file, first generate OBJ files:
+
+```
+cl /c /EHsc src\ColorSpace.cpp src\Comparison.cpp src\Conversion.cpp
+```
+
+then link them into LIB file via `lib.exe` (`bld/` is in `.gitignore`)
+
+```
+lib ColorSpace.obj Comparison.obj Conversion.obj /out:bld\ColorSpace.lib
+```
