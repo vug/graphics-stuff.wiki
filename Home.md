@@ -201,3 +201,35 @@ then link them into LIB file via `lib.exe` (`bld/` is in `.gitignore`)
 ```
 lib ColorSpace.obj Comparison.obj Conversion.obj /out:bld\ColorSpace.lib
 ```
+
+## Mesh Processing
+
+Libraries
+* OpenMesh https://www.graphics.rwth-aachen.de/software/openmesh/
+  * https://www.graphics.rwth-aachen.de/media/papers/openmesh1.pdf
+  * https://www.graphics.rwth-aachen.de/media/openmesh_static/Documentations/OpenMesh-Doc-Latest/index.html Documentation
+  * https://www.graphics.rwth-aachen.de/media/openmesh_static/Documentations/OpenMesh-Doc-Latest/a05908.html Halfedge data structure
+  * https://www.graphics.rwth-aachen.de/media/openmesh_static/Documentations/OpenMesh-Doc-Latest/a05936.html Tutorials
+* http://www.open3d.org/
+  * https://github.com/isl-org/Open3D
+  * http://www.open3d.org/docs/release/cpp_api.html
+  * http://www.open3d.org/docs/0.11.0/cpp_api/classopen3d_1_1geometry_1_1_half_edge_triangle_mesh.html
+  * https://www.open3d.org/docs/release/tutorial/geometry/half_edge_mesh.html (Python?)
+* "The Computational Geometry Algorithms Library" https://www.cgal.org/
+  * https://github.com/CGAL/cgal
+  * https://doc.cgal.org/latest/Manual/packages.html#PkgHalfedgeDS
+  * https://doc.cgal.org/latest/Manual/tutorial_hello_world.html
+  * https://www.ics.uci.edu/~dock/manuals/cgal_manual/HalfedgeDS/Chapter_main.html
+* https://github.com/pmp-library/pmp-library ?
+* https://www.meshlab.net/
+  * https://github.com/cnr-isti-vclab/meshlab ?
+
+## Computer Graphics Courses
+* https://github.com/danielepanozzo/cg "Graduate Computer Graphics, CSCI-GA 2270-001 Fall 2021"
+  * https://cs.nyu.edu/~panozzo//cg/
+* http://courses.cms.caltech.edu/cs171/ "Caltech Introduction to Computer Graphics"
+* https://cs184.eecs.berkeley.edu/sp19 "Computer Graphics and Imaging UC Berkeley CS184/284A"
+  * https://cs184.eecs.berkeley.edu/sp19/article/15/the-half-edge-data-structure
+* Prof Keene's Course
+* Prof Cem Yuksel's Course
+* https://www.cis.upenn.edu/~cis460/16fa/syllabus.html Introduction to Computer Graphics CIS 460/560
