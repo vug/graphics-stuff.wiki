@@ -224,6 +224,16 @@ Libraries
 * https://www.meshlab.net/
   * https://github.com/cnr-isti-vclab/meshlab ?
 
+```
+cd dependencies
+git submodule add https://gitlab.vci.rwth-aachen.de:9000/OpenMesh/OpenMesh.git
+mkdir build
+cd build
+cmake .. -DCMAKE_BUILD_TYPE=Release -DBUILD_APPS=OFF (Apps can be downloaded via binary distribution)
+```
+got errors about missing function definitions or something. Gave up on building myself.
+
+
 ## Computer Graphics Courses
 * https://github.com/danielepanozzo/cg "Graduate Computer Graphics, CSCI-GA 2270-001 Fall 2021"
   * https://cs.nyu.edu/~panozzo//cg/
