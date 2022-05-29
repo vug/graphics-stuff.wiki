@@ -227,9 +227,15 @@ Libraries
 ```
 cd dependencies
 git submodule add https://gitlab.vci.rwth-aachen.de:9000/OpenMesh/OpenMesh.git
+cd ..    # (?)
+git submodule update --init --recursive
+
+cd dependencies\OpenMesh\
 mkdir build
 cd build
-cmake .. -DCMAKE_BUILD_TYPE=Release -DBUILD_APPS=OFF (Apps can be downloaded via binary distribution)
+cmake .. -DCMAKE_BUILD_TYPE=Release -DBUILD_APPS=OFF
+
+cl /W4 /EHsc cube.cpp /I"../dependencies/OpenMesh/src" ../dependencies/OpenMesh/build/Build/lib/OpenMeshCore.lib /MD /D_USE_MATH_DEFINES
 ```
 got errors about missing function definitions or something. Gave up on building myself.
 
